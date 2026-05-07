@@ -1,0 +1,28 @@
+# LangChain 核心 (0.2.x 系列 - 最新稳定版本)
+langchain==0.2.5
+langchain-core==0.2.43
+langchain-openai==0.1.19
+langchain-community==0.2.5
+langchain-text-splitters==0.2.1
+
+# OpenAI SDK (必须 >= 1.32.0)
+openai==1.109.1
+
+# 向量库
+faiss-cpu==1.8.0
+
+# 文档解析
+python-docx==1.1.0
+PyPDF2==3.0.1
+pymupdf==1.24.0
+
+# Web 界面
+streamlit==1.36.0
+python-multipart==0.0.9
+
+# 工具库
+tiktoken==0.7.0
+python-dotenv==1.0.1
+
+# Pydantic (必须使用 2.7.x 版本)
+pydantic==2.7.4
